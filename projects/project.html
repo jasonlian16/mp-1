@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Projects | Jason's Resume</title>
+        <link rel="stylesheet" type="text/css" href="../style.css">
+    </head>
+    <body>
+        <div id="page-wrapper">
+            <header>
+                <h1>Jason Lian Resume</h1>
+                <p>A website showcasing Jason's accomplishments</p>
+            </header>
+
+            <div id="container">
+                <nav>
+                    <ul>
+                        <li> <a href="../index.html">Home</a> </li>
+                        <li> <a href="../edu/edu.html">Education</a> </li>
+                        <li> <a href="project.html">Projects</a> </li>
+                        <li> <a href="../exp/exp.html">Experiences</a> </li>
+                        <li> <a href="../ext/ext.html">Extracurricular</a> </li>
+                        <li> <a href="../more/more.html">More</a> </li>
+                    </ul>
+                </nav>
+
+                <main>
+                    <br>
+                    <h2 id="Projects">Projects</h2>
+
+                    <div class="project-section">
+                        <h3>Etch-A-Sketch</h3>
+                        <p class="tech">HTML, CSS, JavaScript</p>
+                        <br>
+                        <p>
+                            Implemented a customizable grid canvas that dynamically adjusts based on user input, 
+                            developed an interactive hover effect that assigns a random color to each cell,
+                            integrated reset and customization options to allow users to easily clear the canvas 
+                            and modify drawing parameters in real time.
+                        </p>
+                        <a href="https://github.com/jasonlian33/etch-a-sketch"> github.com/jasonlian33/etch-a-sketch</a>
+                        <p></p>
+                        <br>
+                    
+                        <h3>Connect 4</h3>
+                        <p class="tech">Python</p>
+                        <br>
+                        <p>
+                            Developed an AI player with multiple difficulty levels using an optimized algorithm to evaluate and predict future moves,
+                            implemented the game graphics using ASCII Art, Developed a beginner friendly interface that offers real time feedback 
+                            including updates for player turns, notification when a column is full, and an automatic determination of the game’s outcome.
+                        </p>
+                        <br>
+
+                        <h3>JavaScript Calculator</h3>
+                        <p class="tech"> HTML, CSS, JavaScript</p>
+                        <br>
+                        <div class="calculator">
+                            <!-- Create input boxes and labels for the two numbers-->
+                            <label for="numberOne"> First Number</label>
+                            <input type="text" id="first-number" name="numberOne">
+
+                            <label for="numberTwo"> Second Number</label>
+                            <input type="text" id="second-number" name="numberTwo">
+
+                            <!-- Create buttons for each operations-->
+                            <div class="buttons">
+                                <button onclick="addition()"> +</button>
+                                <button onclick="subtraction()"> -</button>
+                                <button onclick="multiply()"> *</button>
+                                <button onclick="divide()"> /</button>
+                                <button onclick="power()"> **</button>
+                                <button onclick="clearInputs()"> Clear</button>
+                            </div> 
+                            <h3 id="output"></h3>
+
+                            <script src="../index.js"></script>
+                        </div>
+                    </div>                   
+                </main>
+
+
+                
+            </div>
+            
+
+            <footer>
+                <p>All rights reserved by Jason Lian <a href="">Credits</a> &#169; </p>
+            </footer>
+
+        </div>
+
+        
+    </body>
+</html>
+
+

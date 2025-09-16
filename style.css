@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#page-wrapper{
+    width: 80vw;
+    background-color: #F5EFE6;
+    margin: 0 auto;
+    text-align: center;
+}
+
+img{
+    width: 35%; 
+    height: auto; 
+    margin: 10px 0;
+}
+
+
+#container{
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+}
+
+header, footer{
+    background-color: #6D94C5;
+}
+
+header{
+    text-align: left;
+}
+
+nav{
+    background-color: #E8DFCA;
+    width: 30%;
+}
+
+nav ul{
+    padding-left: 0;
+    list-style: none;  
+}    
+
+nav li{
+    border: 1px solid ;
+    padding: 10px;
+    background-color: #CBDCEB;
+    margin-top: 17%;
+
+}
+
+
+nav a{
+    text-decoration: none;
+    font-size: calc(20px + 2px); 
+
+}
+
+main{
+    height: 100%;
+    width: 70%;
+}
+
+/* CSS for Education Section */
+.edu-content{
+    text-align: left;
+    margin-left: 10px;
+}
+
+.edu-content li{
+    margin: 5px;
+}
+
+/* CSS for Experience Section */
+.exp-content{
+    text-align: left;
+    margin-left: 10px;
+}
+
+.role{
+    font-style: italic;
+}
+
+/*CSS for Extracurricular Section */
+.ext-content{
+    text-align: left;
+    margin: 10px;
+}
+/* CSS for Project Section*/
+.project-section{
+    text-align: left;
+    margin: 10px;
+}
+
+.tech{
+    font-style: italic;
+}
+
+/* CSS for More Section*/
+.more-section{
+    text-align: left;
+    margin: 10px;
+}
+
+/* calculator style*/
+
+.calculator{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    border-radius: 10px;
+    border: 1px solid;
+    align-items: center;
+    max-width: 50%;
+    height: 35vh;
+    background-color: #DDF4E7;
+    
+}
+
+.calculator input{
+    display: flex;
+    max-width: 40%;
+}
+
+button{
+    background-color: #67C090;
+    border-radius: 5px;
+}
+
+/* above is desktop, below is mobile*/
+
+@media screen and (max-width:1000px){
+    #container{
+        flex-direction: column;
+        overflow: auto; /* if content/text overflows the container, overflow makes the content so everything fits within the container*/
+    }
+
+    header{
+        text-align: center;
+    }
+
+    nav{
+        width: 100%;
+    }
+
+    .calculator{
+        height: 18vh;
+    }
+
+    nav li{
+        display: inline;
+        border: 1px solid;
+        padding: 0px 2px;
+        margin: 0 1%;
+    }
+
+    nav a{
+        font-size: calc(10px + 2px);
+
+    }
+
+    main{
+        height: 100vh;
+        width: 100%;
+    }
+
+    .ext-content{
+        max-height: 100%;
+    }
+
+}
